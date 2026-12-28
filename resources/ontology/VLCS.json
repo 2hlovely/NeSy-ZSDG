@@ -1,0 +1,4900 @@
+{
+  "version": "CAD5.0-provenance-scoped",
+  "dataset": "VLCS",
+  "classes": [
+    {
+      "class_id": 0,
+      "raw_name": "0",
+      "display_name": "bird",
+      "aliases": [
+        "0",
+        "bird"
+      ],
+      "sense": "animal",
+      "ambiguous": false,
+      "concept_id": "class:0",
+      "resolved_name": "bird",
+      "soft_parent": "Bird",
+      "reviewed_sense": "bird"
+    },
+    {
+      "class_id": 1,
+      "raw_name": "1",
+      "display_name": "car",
+      "aliases": [
+        "1",
+        "car"
+      ],
+      "sense": "vehicle",
+      "ambiguous": false,
+      "concept_id": "class:1",
+      "resolved_name": "car",
+      "soft_parent": "Vehicle",
+      "reviewed_sense": "vehicle"
+    },
+    {
+      "class_id": 2,
+      "raw_name": "2",
+      "display_name": "chair",
+      "aliases": [
+        "2",
+        "chair"
+      ],
+      "sense": "furniture",
+      "ambiguous": false,
+      "concept_id": "class:2",
+      "resolved_name": "chair",
+      "soft_parent": "Furniture",
+      "reviewed_sense": "furniture"
+    },
+    {
+      "class_id": 3,
+      "raw_name": "3",
+      "display_name": "dog",
+      "aliases": [
+        "3",
+        "dog"
+      ],
+      "sense": "animal",
+      "ambiguous": false,
+      "concept_id": "class:3",
+      "resolved_name": "dog",
+      "soft_parent": "Mammal",
+      "reviewed_sense": "animal"
+    },
+    {
+      "class_id": 4,
+      "raw_name": "4",
+      "display_name": "person",
+      "aliases": [
+        "4",
+        "person"
+      ],
+      "sense": "human",
+      "ambiguous": false,
+      "concept_id": "class:4",
+      "resolved_name": "person",
+      "soft_parent": "Human",
+      "reviewed_sense": "human"
+    }
+  ],
+  "taxonomy": {
+    "Entity": null,
+    "LivingEntity": "Entity",
+    "Animal": "LivingEntity",
+    "Mammal": "Animal",
+    "Bird": "Animal",
+    "Plant": "LivingEntity",
+    "Fungus": "LivingEntity",
+    "Human": "Mammal",
+    "Invertebrate": "Animal",
+    "Artifact": "Entity",
+    "Vehicle": "Artifact",
+    "Furniture": "Artifact",
+    "Tool": "Artifact",
+    "Device": "Artifact",
+    "Instrument": "Artifact",
+    "Building": "Artifact",
+    "Structure": "Artifact",
+    "Clothing": "Artifact",
+    "Accessory": "Artifact",
+    "Container": "Artifact",
+    "SportsEquipment": "Artifact",
+    "Document": "Artifact",
+    "Sign": "Artifact",
+    "Weapon": "Artifact",
+    "Toy": "Artifact",
+    "Fixture": "Artifact",
+    "Food": "Entity",
+    "BodyPartConcept": "Entity",
+    "PlantPart": "Entity",
+    "Component": "Entity",
+    "NaturalEntity": "Entity",
+    "NaturalPhenomenon": "Entity",
+    "Scene": "Entity",
+    "GeometricConcept": "Entity",
+    "Symbol": "Entity",
+    "FictionalEntity": "Entity",
+    "Activity": "Entity",
+    "VisualArtwork": "Artifact",
+    "Material": "Entity"
+  },
+  "factors": {
+    "color": [
+      [
+        "faithful_color",
+        "natural faithful colors"
+      ],
+      [
+        "stylized_color",
+        "altered simplified colors"
+      ],
+      [
+        "monochrome",
+        "monochromatic presentation with little chromatic information"
+      ]
+    ],
+    "texture": [
+      [
+        "detailed_texture",
+        "detailed fine surface texture"
+      ],
+      [
+        "simplified_texture",
+        "simplified coarse surface detail"
+      ],
+      [
+        "textureless",
+        "smooth presentation lacking fine surface detail"
+      ]
+    ],
+    "shape": [
+      [
+        "accurate_shape",
+        "accurate natural object contours and shapes"
+      ],
+      [
+        "exaggerated_shape",
+        "exaggerated object shapes and contours"
+      ],
+      [
+        "distorted_shape",
+        "strongly distorted object shapes and contours"
+      ]
+    ],
+    "abstraction": [
+      [
+        "realistic",
+        "realistic visually concrete representation"
+      ],
+      [
+        "stylized",
+        "stylized simplified visual representation"
+      ],
+      [
+        "high_abstraction",
+        "highly abstract representation with few defining details"
+      ]
+    ],
+    "structure": [
+      [
+        "complete_structure",
+        "complete object structure with identifiable parts"
+      ],
+      [
+        "partial_simplification",
+        "partially simplified object structure"
+      ],
+      [
+        "severe_simplification",
+        "severely simplified object structure with few parts"
+      ]
+    ],
+    "context": [
+      [
+        "rich_context",
+        "rich surrounding environmental context"
+      ],
+      [
+        "simple_context",
+        "simple sparse surrounding context"
+      ],
+      [
+        "context_loss",
+        "isolated subject with little surrounding context"
+      ]
+    ]
+  },
+  "assertions": [
+    {
+      "assertion_id": "VLCS:c0:a0",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 0,
+      "group_id": "attr:0",
+      "axis": "body_covering",
+      "type": "Texture",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.7400000095367432,
+      "source_status": "explicit_parent_fact",
+      "source_ids": [
+        "body_covering::feathers"
+      ],
+      "legacy_phrase": "overlapping feathers covering the body",
+      "scoped_phrases": [
+        "overlapping feathers covering the body"
+      ],
+      "phrase": "overlapping feathers covering the body",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.2640000104904175,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a1",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 1,
+      "group_id": "attr:1",
+      "axis": "body_proportion",
+      "type": "Proportion",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "body_proportion::egg_shaped_torso"
+      ],
+      "legacy_phrase": "plump egg-shaped torso wider than the head",
+      "scoped_phrases": [
+        "plump egg-shaped torso wider than the head"
+      ],
+      "phrase": "plump egg-shaped torso wider than the head",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.800000011920929,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a6",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 6,
+      "group_id": "attr:6",
+      "axis": "color_pattern",
+      "type": "Pattern",
+      "role": "surface",
+      "profile": "surface_pattern",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "color_pattern::mottled_pattern"
+      ],
+      "legacy_phrase": "mottled lighter and darker patches across the body",
+      "scoped_phrases": [
+        "mottled lighter and darker patches across the body"
+      ],
+      "phrase": "mottled lighter and darker patches across the body",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.75,
+          0.35
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.65,
+          0.2
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a8",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 8,
+      "group_id": "attr:8",
+      "axis": "dominant_color",
+      "type": "Color",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "dominant_color::brown"
+      ],
+      "legacy_phrase": "mostly brown plumage",
+      "scoped_phrases": [
+        "mostly brown plumage"
+      ],
+      "phrase": "mostly brown plumage",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a12",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 12,
+      "group_id": "attr:12",
+      "axis": "foot_terminal_structure",
+      "type": "BodyPart",
+      "role": "foot",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "foot_terminal_structure::clawed_foot"
+      ],
+      "legacy_phrase": "thin scaly legs ending in clawed toes",
+      "scoped_phrases": [
+        "thin scaly legs ending in clawed toes"
+      ],
+      "phrase": "thin scaly legs ending in clawed toes",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a19",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 19,
+      "group_id": "attr:19",
+      "axis": "head_shape",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "fine_detail",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "head_shape::small_head"
+      ],
+      "legacy_phrase": "small rounded head on a slender neck",
+      "scoped_phrases": [
+        "small rounded head on a slender neck"
+      ],
+      "phrase": "small rounded head on a slender neck",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.65,
+          0.2
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.12
+        ],
+        [
+          1.0,
+          0.5,
+          0.15
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a24",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 24,
+      "group_id": "attr:24",
+      "axis": "limb_arrangement",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "limb_arrangement::two_legs"
+      ],
+      "legacy_phrase": "two upright legs beneath the body",
+      "scoped_phrases": [
+        "two upright legs beneath the body"
+      ],
+      "phrase": "two upright legs beneath the body",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a27",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 27,
+      "group_id": "attr:27",
+      "axis": "material_appearance",
+      "type": "Material",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "material_appearance::glossy_sheen"
+      ],
+      "legacy_phrase": "slightly glossy sheen on the plumage",
+      "scoped_phrases": [
+        "slightly glossy sheen on the plumage"
+      ],
+      "phrase": "slightly glossy sheen on the plumage",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a36",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 36,
+      "group_id": "attr:36",
+      "axis": "overall_silhouette",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "overall_silhouette::rounded_body"
+      ],
+      "legacy_phrase": "compact rounded body tapering toward the rear",
+      "scoped_phrases": [
+        "compact rounded body tapering toward the rear"
+      ],
+      "phrase": "compact rounded body tapering toward the rear",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.9,
+          0.6
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a44",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 44,
+      "group_id": "attr:44",
+      "axis": "snout_shape",
+      "type": "BodyPart",
+      "role": "head",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "snout_shape::beak"
+      ],
+      "legacy_phrase": "hard pointed beak projecting from the face",
+      "scoped_phrases": [
+        "hard pointed beak projecting from the face"
+      ],
+      "phrase": "hard pointed beak projecting from the face",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a50",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 50,
+      "group_id": "attr:50",
+      "axis": "symmetry",
+      "type": "PartConfiguration",
+      "role": "whole",
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "symmetry::bilateral_symmetry"
+      ],
+      "legacy_phrase": "left and right sides mirror each other",
+      "scoped_phrases": [
+        "left and right sides mirror each other"
+      ],
+      "phrase": "left and right sides mirror each other",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": true,
+      "ranking_prior": 0.21000000834465027,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a52",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 52,
+      "group_id": "attr:52",
+      "axis": "tail_shape",
+      "type": "BodyPart",
+      "role": "tail",
+      "profile": "large_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "tail_shape::tail_feathers"
+      ],
+      "legacy_phrase": "fan of stiff feathers trailing behind",
+      "scoped_phrases": [
+        "fan of stiff feathers trailing behind"
+      ],
+      "phrase": "fan of stiff feathers trailing behind",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.85,
+          0.5
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a53",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 53,
+      "group_id": "attr:53",
+      "axis": "texture_pattern",
+      "type": "Texture",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "texture_pattern::feathers"
+      ],
+      "legacy_phrase": "body covered in overlapping smooth feathers",
+      "scoped_phrases": [
+        "body covered in overlapping smooth feathers"
+      ],
+      "phrase": "body covered in overlapping smooth feathers",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a59",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 59,
+      "group_id": "attr:59",
+      "axis": "wing_shape",
+      "type": "BodyPart",
+      "role": "wing",
+      "profile": "large_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "wing_shape::wing"
+      ],
+      "legacy_phrase": "pair of feathered wings spread to the sides",
+      "scoped_phrases": [
+        "pair of feathered wings spread to the sides"
+      ],
+      "phrase": "pair of feathered wings spread to the sides",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.85,
+          0.5
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a60",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 60,
+      "group_id": "atom:beak",
+      "axis": "curated:head",
+      "type": "BodyPart",
+      "role": "head",
+      "profile": "large_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "projecting pointed or curved beak on head",
+      "scoped_phrases": [
+        "projecting pointed or curved beak on head"
+      ],
+      "phrase": "projecting pointed or curved beak on head",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.85,
+          0.5
+        ],
+        [
+          1,
+          0.8,
+          0.45
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c0:a63",
+      "class_id": 0,
+      "class_name": "bird",
+      "attribute_id": 63,
+      "group_id": "atom:feather_wings",
+      "axis": "curated:wing",
+      "type": "BodyPart",
+      "role": "wing",
+      "profile": "large_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "paired wings covered in feathers",
+      "scoped_phrases": [
+        "paired wings covered in feathers"
+      ],
+      "phrase": "paired wings covered in feathers",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.85,
+          0.5
+        ],
+        [
+          1,
+          0.8,
+          0.45
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a2",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 2,
+      "group_id": "attr:2",
+      "axis": "body_proportion",
+      "type": "Proportion",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "body_proportion::elongated_proportion"
+      ],
+      "legacy_phrase": "elongated proportion roughly twice as long as tall",
+      "scoped_phrases": [
+        "elongated proportion roughly twice as long as tall"
+      ],
+      "phrase": "elongated proportion roughly twice as long as tall",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.800000011920929,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a9",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 9,
+      "group_id": "attr:9",
+      "axis": "dominant_color",
+      "type": "Color",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "dominant_color::red"
+      ],
+      "legacy_phrase": "glossy red body panels",
+      "scoped_phrases": [
+        "glossy red body panels"
+      ],
+      "phrase": "glossy red body panels",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a18",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 18,
+      "group_id": "attr:18",
+      "axis": "head_shape",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "head_shape::rounded_hood"
+      ],
+      "legacy_phrase": "rounded sloping hood at the front",
+      "scoped_phrases": [
+        "rounded sloping hood at the front"
+      ],
+      "phrase": "rounded sloping hood at the front",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a28",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 28,
+      "group_id": "attr:28",
+      "axis": "material_appearance",
+      "type": "Material",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "material_appearance::painted_metal"
+      ],
+      "legacy_phrase": "smooth painted metal panels",
+      "scoped_phrases": [
+        "smooth painted metal panels"
+      ],
+      "phrase": "smooth painted metal panels",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a31",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 31,
+      "group_id": "attr:31",
+      "axis": "opening_geometry",
+      "type": "BodyPart",
+      "role": "opening",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "opening_geometry::window"
+      ],
+      "legacy_phrase": "glazed windows set into the upper cabin",
+      "scoped_phrases": [
+        "glazed windows set into the upper cabin"
+      ],
+      "phrase": "glazed windows set into the upper cabin",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a32",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 32,
+      "group_id": "attr:32",
+      "axis": "overall_silhouette",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "overall_silhouette::boxy_body"
+      ],
+      "legacy_phrase": "long boxy body with a lower front and higher cabin",
+      "scoped_phrases": [
+        "long boxy body with a lower front and higher cabin"
+      ],
+      "phrase": "long boxy body with a lower front and higher cabin",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.9,
+          0.6
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a33",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 33,
+      "group_id": "attr:33",
+      "axis": "overall_silhouette",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.5799999833106995,
+      "source_status": "explicit_parent_fact",
+      "source_ids": [
+        "overall_silhouette::defined_outer_contour"
+      ],
+      "legacy_phrase": "a solid body with a defined outer contour",
+      "scoped_phrases": [
+        "a solid body with a defined outer contour"
+      ],
+      "phrase": "a solid body with a defined outer contour",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": true,
+      "ranking_prior": 0.05599998831748962,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.9,
+          0.6
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a39",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 39,
+      "group_id": "attr:39",
+      "axis": "part_attachment",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "part_attachment::bumper"
+      ],
+      "legacy_phrase": "bumper bars attached at the front and rear",
+      "scoped_phrases": [
+        "bumper bars attached at the front and rear"
+      ],
+      "phrase": "bumper bars attached at the front and rear",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a41",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 41,
+      "group_id": "attr:41",
+      "axis": "part_layout",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "part_layout::cabin_above_chassis"
+      ],
+      "legacy_phrase": "enclosed cabin sitting above a flat chassis",
+      "scoped_phrases": [
+        "enclosed cabin sitting above a flat chassis"
+      ],
+      "phrase": "enclosed cabin sitting above a flat chassis",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a48",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 48,
+      "group_id": "attr:48",
+      "axis": "surface_controls",
+      "type": "BodyPart",
+      "role": "surface",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "surface_controls::door"
+      ],
+      "legacy_phrase": "side doors with visible seams and handles",
+      "scoped_phrases": [
+        "side doors with visible seams and handles"
+      ],
+      "phrase": "side doors with visible seams and handles",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a49",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 49,
+      "group_id": "attr:49",
+      "axis": "surface_controls",
+      "type": "BodyPart",
+      "role": "surface",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "surface_controls::headlight"
+      ],
+      "legacy_phrase": "paired headlights set into the front corners",
+      "scoped_phrases": [
+        "paired headlights set into the front corners"
+      ],
+      "phrase": "paired headlights set into the front corners",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a50",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 50,
+      "group_id": "attr:50",
+      "axis": "symmetry",
+      "type": "PartConfiguration",
+      "role": "whole",
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "symmetry::bilateral_symmetry"
+      ],
+      "legacy_phrase": "left and right sides mirror each other",
+      "scoped_phrases": [
+        "left and right sides mirror each other"
+      ],
+      "phrase": "left and right sides mirror each other",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": true,
+      "ranking_prior": 0.21000000834465027,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a56",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 56,
+      "group_id": "attr:56",
+      "axis": "texture_pattern",
+      "type": "Texture",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "texture_pattern::smooth_surface"
+      ],
+      "legacy_phrase": "smooth unbroken reflective surface",
+      "scoped_phrases": [
+        "smooth unbroken reflective surface"
+      ],
+      "phrase": "smooth unbroken reflective surface",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a58",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 58,
+      "group_id": "attr:58",
+      "axis": "wheel_arrangement",
+      "type": "BodyPart",
+      "role": "wheel",
+      "profile": "large_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "wheel_arrangement::four_wheels"
+      ],
+      "legacy_phrase": "four round wheels at the corners of the base",
+      "scoped_phrases": [
+        "four round wheels at the corners of the base"
+      ],
+      "phrase": "four round wheels at the corners of the base",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.85,
+          0.5
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a62",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 62,
+      "group_id": "atom:enclosed_cabin",
+      "axis": "curated:whole",
+      "type": "BodyPart",
+      "role": "whole",
+      "profile": "large_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "enclosed passenger cabin above wheels",
+      "scoped_phrases": [
+        "enclosed passenger cabin above wheels"
+      ],
+      "phrase": "enclosed passenger cabin above wheels",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.85,
+          0.5
+        ],
+        [
+          1,
+          0.8,
+          0.45
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c1:a64",
+      "class_id": 1,
+      "class_name": "car",
+      "attribute_id": 64,
+      "group_id": "atom:four_wheels",
+      "axis": "curated:wheel",
+      "type": "BodyPart",
+      "role": "wheel",
+      "profile": "large_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "four wheels below vehicle body",
+      "scoped_phrases": [
+        "four wheels below vehicle body"
+      ],
+      "phrase": "four wheels below vehicle body",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.85,
+          0.5
+        ],
+        [
+          1,
+          0.8,
+          0.45
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a4",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 4,
+      "group_id": "attr:4",
+      "axis": "body_proportion",
+      "type": "Proportion",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "body_proportion::tall_backrest"
+      ],
+      "legacy_phrase": "backrest about as tall as the legs are long",
+      "scoped_phrases": [
+        "backrest about as tall as the legs are long"
+      ],
+      "phrase": "backrest about as tall as the legs are long",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.800000011920929,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a8",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 8,
+      "group_id": "attr:8",
+      "axis": "dominant_color",
+      "type": "Color",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "dominant_color::brown"
+      ],
+      "legacy_phrase": "mostly brown plumage",
+      "scoped_phrases": [
+        "warm brown finish"
+      ],
+      "phrase": "warm brown finish",
+      "scope_mismatch": true,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a15",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 15,
+      "group_id": "attr:15",
+      "axis": "handle_geometry",
+      "type": "BodyPart",
+      "role": "handle",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "handle_geometry::armrest"
+      ],
+      "legacy_phrase": "short armrests along the sides of the seat",
+      "scoped_phrases": [
+        "short armrests along the sides of the seat"
+      ],
+      "phrase": "short armrests along the sides of the seat",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a22",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 22,
+      "group_id": "attr:22",
+      "axis": "limb_arrangement",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "limb_arrangement::splayed_legs"
+      ],
+      "legacy_phrase": "legs angled slightly outward toward the floor",
+      "scoped_phrases": [
+        "legs angled slightly outward toward the floor"
+      ],
+      "phrase": "legs angled slightly outward toward the floor",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a29",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 29,
+      "group_id": "attr:29",
+      "axis": "material_appearance",
+      "type": "Material",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "material_appearance::wood"
+      ],
+      "legacy_phrase": "smooth wooden surfaces with visible grain",
+      "scoped_phrases": [
+        "smooth wooden surfaces with visible grain"
+      ],
+      "phrase": "smooth wooden surfaces with visible grain",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a30",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 30,
+      "group_id": "attr:30",
+      "axis": "neck_geometry",
+      "type": "BodyPart",
+      "role": "neck",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "neck_geometry::slatted_back"
+      ],
+      "legacy_phrase": "narrow vertical slats forming the back",
+      "scoped_phrases": [
+        "narrow vertical slats forming the back"
+      ],
+      "phrase": "narrow vertical slats forming the back",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a35",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 35,
+      "group_id": "attr:35",
+      "axis": "overall_silhouette",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "overall_silhouette::l_shaped_profile"
+      ],
+      "legacy_phrase": "L-shaped profile of seat and upright back",
+      "scoped_phrases": [
+        "L-shaped profile of seat and upright back"
+      ],
+      "phrase": "L-shaped profile of seat and upright back",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.9,
+          0.6
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a38",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 38,
+      "group_id": "attr:38",
+      "axis": "part_attachment",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "part_attachment::backrest"
+      ],
+      "legacy_phrase": "upright backrest rising from the rear of the seat",
+      "scoped_phrases": [
+        "upright backrest rising from the rear of the seat"
+      ],
+      "phrase": "upright backrest rising from the rear of the seat",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a42",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 42,
+      "group_id": "attr:42",
+      "axis": "part_layout",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "part_layout::flat_seat"
+      ],
+      "legacy_phrase": "flat horizontal seat panel",
+      "scoped_phrases": [
+        "flat horizontal seat panel"
+      ],
+      "phrase": "flat horizontal seat panel",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a47",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 47,
+      "group_id": "attr:47",
+      "axis": "support_structure",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "large_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "support_structure::four_legs"
+      ],
+      "legacy_phrase": "four straight legs supporting the seat",
+      "scoped_phrases": [
+        "four straight legs supporting the seat"
+      ],
+      "phrase": "four straight legs supporting the seat",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.85,
+          0.5
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a50",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 50,
+      "group_id": "attr:50",
+      "axis": "symmetry",
+      "type": "PartConfiguration",
+      "role": "whole",
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "symmetry::bilateral_symmetry"
+      ],
+      "legacy_phrase": "left and right sides mirror each other",
+      "scoped_phrases": [
+        "left and right halves mirror each other"
+      ],
+      "phrase": "left and right halves mirror each other",
+      "scope_mismatch": true,
+      "structural": true,
+      "generic": true,
+      "ranking_prior": 0.21000000834465027,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a57",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 57,
+      "group_id": "attr:57",
+      "axis": "texture_pattern",
+      "type": "Texture",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "texture_pattern::wood_grain"
+      ],
+      "legacy_phrase": "fine linear grain across the panels",
+      "scoped_phrases": [
+        "fine linear grain across the panels"
+      ],
+      "phrase": "fine linear grain across the panels",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c2:a69",
+      "class_id": 2,
+      "class_name": "chair",
+      "attribute_id": 69,
+      "group_id": "atom:seat_back",
+      "axis": "curated:whole",
+      "type": "BodyPart",
+      "role": "whole",
+      "profile": "large_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "raised seat with upright backrest",
+      "scoped_phrases": [
+        "raised seat with upright backrest"
+      ],
+      "phrase": "raised seat with upright backrest",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.85,
+          0.5
+        ],
+        [
+          1,
+          0.8,
+          0.45
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a3",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 3,
+      "group_id": "attr:3",
+      "axis": "body_proportion",
+      "type": "Proportion",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "body_proportion::sturdy_torso"
+      ],
+      "legacy_phrase": "sturdy torso longer than the legs are tall",
+      "scoped_phrases": [
+        "sturdy torso longer than the legs are tall"
+      ],
+      "phrase": "sturdy torso longer than the legs are tall",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.800000011920929,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a7",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 7,
+      "group_id": "attr:7",
+      "axis": "color_pattern",
+      "type": "Pattern",
+      "role": "surface",
+      "profile": "surface_pattern",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "color_pattern::patchy_pattern"
+      ],
+      "legacy_phrase": "lighter patches on the chest and paws",
+      "scoped_phrases": [
+        "lighter patches on the chest and paws"
+      ],
+      "phrase": "lighter patches on the chest and paws",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.75,
+          0.35
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.65,
+          0.2
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a8",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 8,
+      "group_id": "attr:8",
+      "axis": "dominant_color",
+      "type": "Color",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "dominant_color::brown"
+      ],
+      "legacy_phrase": "mostly brown plumage",
+      "scoped_phrases": [
+        "mostly brown coat"
+      ],
+      "phrase": "mostly brown coat",
+      "scope_mismatch": true,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a11",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 11,
+      "group_id": "attr:11",
+      "axis": "ear_shape",
+      "type": "BodyPart",
+      "role": "head",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "ear_shape::floppy_ear"
+      ],
+      "legacy_phrase": "soft ears hanging down beside the head",
+      "scoped_phrases": [
+        "soft ears hanging down beside the head"
+      ],
+      "phrase": "soft ears hanging down beside the head",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a14",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 14,
+      "group_id": "attr:14",
+      "axis": "foot_terminal_structure",
+      "type": "BodyPart",
+      "role": "foot",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "foot_terminal_structure::paw"
+      ],
+      "legacy_phrase": "padded paws with visible claws",
+      "scoped_phrases": [
+        "padded paws with visible claws"
+      ],
+      "phrase": "padded paws with visible claws",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a16",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 16,
+      "group_id": "attr:16",
+      "axis": "head_shape",
+      "type": "Shape",
+      "role": null,
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "head_shape::blocky_head"
+      ],
+      "legacy_phrase": "broad blocky head with a domed forehead",
+      "scoped_phrases": [
+        "broad blocky head with a domed forehead"
+      ],
+      "phrase": "broad blocky head with a domed forehead",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          0.9,
+          0.6
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a20",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 20,
+      "group_id": "attr:20",
+      "axis": "limb_arrangement",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "limb_arrangement::four_legs"
+      ],
+      "legacy_phrase": "four legs set beneath the torso",
+      "scoped_phrases": [
+        "four legs set beneath the torso"
+      ],
+      "phrase": "four legs set beneath the torso",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a21",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 21,
+      "group_id": "attr:21",
+      "axis": "limb_arrangement",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.7400000095367432,
+      "source_status": "explicit_parent_fact",
+      "source_ids": [
+        "limb_arrangement::limbs"
+      ],
+      "legacy_phrase": "jointed limbs attached to a torso",
+      "scoped_phrases": [
+        "jointed limbs attached to a torso"
+      ],
+      "phrase": "jointed limbs attached to a torso",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.48000001907348633,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a26",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 26,
+      "group_id": "attr:26",
+      "axis": "material_appearance",
+      "type": "Material",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "material_appearance::glossy_coat"
+      ],
+      "legacy_phrase": "slightly glossy sheen on the coat",
+      "scoped_phrases": [
+        "slightly glossy sheen on the coat"
+      ],
+      "phrase": "slightly glossy sheen on the coat",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a34",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 34,
+      "group_id": "attr:34",
+      "axis": "overall_silhouette",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "overall_silhouette::four_legged_stance"
+      ],
+      "legacy_phrase": "four-legged stance with level back",
+      "scoped_phrases": [
+        "four-legged stance with level back"
+      ],
+      "phrase": "four-legged stance with level back",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.9,
+          0.6
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a45",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 45,
+      "group_id": "attr:45",
+      "axis": "snout_shape",
+      "type": "BodyPart",
+      "role": "head",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "snout_shape::muzzle"
+      ],
+      "legacy_phrase": "elongated muzzle projecting from the face",
+      "scoped_phrases": [
+        "elongated muzzle projecting from the face"
+      ],
+      "phrase": "elongated muzzle projecting from the face",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a50",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 50,
+      "group_id": "attr:50",
+      "axis": "symmetry",
+      "type": "PartConfiguration",
+      "role": "whole",
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "symmetry::bilateral_symmetry"
+      ],
+      "legacy_phrase": "left and right sides mirror each other",
+      "scoped_phrases": [
+        "left and right sides mirror each other"
+      ],
+      "phrase": "left and right sides mirror each other",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": true,
+      "ranking_prior": 0.21000000834465027,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a51",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 51,
+      "group_id": "attr:51",
+      "axis": "tail_shape",
+      "type": "BodyPart",
+      "role": "tail",
+      "profile": "large_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "tail_shape::tail"
+      ],
+      "legacy_phrase": "tail curving upward behind the body",
+      "scoped_phrases": [
+        "tail curving upward behind the body"
+      ],
+      "phrase": "tail curving upward behind the body",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.85,
+          0.5
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a54",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 54,
+      "group_id": "attr:54",
+      "axis": "texture_pattern",
+      "type": "Texture",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "texture_pattern::fur"
+      ],
+      "legacy_phrase": "body covered in short dense fur",
+      "scoped_phrases": [
+        "body covered in short dense fur"
+      ],
+      "phrase": "body covered in short dense fur",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.33000001311302185,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a66",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 66,
+      "group_id": "atom:muzzle",
+      "axis": "curated:head",
+      "type": "BodyPart",
+      "role": "head",
+      "profile": "large_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "projecting muzzle at front of head",
+      "scoped_phrases": [
+        "projecting muzzle at front of head"
+      ],
+      "phrase": "projecting muzzle at front of head",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.85,
+          0.5
+        ],
+        [
+          1,
+          0.8,
+          0.45
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a67",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 67,
+      "group_id": "atom:paws",
+      "axis": "curated:foot",
+      "type": "BodyPart",
+      "role": "foot",
+      "profile": "local_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "rounded paws at ends of legs",
+      "scoped_phrases": [
+        "rounded paws at ends of legs"
+      ],
+      "phrase": "rounded paws at ends of legs",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.7,
+          0.3
+        ],
+        [
+          1,
+          0.65,
+          0.25
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c3:a68",
+      "class_id": 3,
+      "class_name": "dog",
+      "attribute_id": 68,
+      "group_id": "atom:quadruped",
+      "axis": "curated:whole",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "four-legged body with horizontal torso",
+      "scoped_phrases": [
+        "four-legged body with horizontal torso"
+      ],
+      "phrase": "four-legged body with horizontal torso",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.8,
+          0.5
+        ],
+        [
+          1,
+          0.9,
+          0.6
+        ],
+        [
+          1,
+          0.9,
+          0.7
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a5",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 5,
+      "group_id": "attr:5",
+      "axis": "body_proportion",
+      "type": "Proportion",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "body_proportion::tall_slender_proportion"
+      ],
+      "legacy_phrase": "tall slender proportion with long limbs",
+      "scoped_phrases": [
+        "tall slender proportion with long limbs"
+      ],
+      "phrase": "tall slender proportion with long limbs",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.800000011920929,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a10",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 10,
+      "group_id": "attr:10",
+      "axis": "dominant_color",
+      "type": "Color",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "dominant_color::skin_tone"
+      ],
+      "legacy_phrase": "bare skin visible on the face and hands",
+      "scoped_phrases": [
+        "bare skin visible on the face and hands"
+      ],
+      "phrase": "bare skin visible on the face and hands",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a13",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 13,
+      "group_id": "attr:13",
+      "axis": "foot_terminal_structure",
+      "type": "BodyPart",
+      "role": "foot",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "foot_terminal_structure::foot"
+      ],
+      "legacy_phrase": "flat feet resting on the ground",
+      "scoped_phrases": [
+        "flat feet resting on the ground"
+      ],
+      "phrase": "flat feet resting on the ground",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a17",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 17,
+      "group_id": "attr:17",
+      "axis": "head_shape",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "head_shape::rounded_head"
+      ],
+      "legacy_phrase": "rounded head atop a short neck",
+      "scoped_phrases": [
+        "rounded head atop a short neck"
+      ],
+      "phrase": "rounded head atop a short neck",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a21",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 21,
+      "group_id": "attr:21",
+      "axis": "limb_arrangement",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.6919999718666077,
+      "source_status": "explicit_parent_fact",
+      "source_ids": [
+        "limb_arrangement::limbs"
+      ],
+      "legacy_phrase": "jointed limbs attached to a torso",
+      "scoped_phrases": [
+        "jointed limbs attached to a torso"
+      ],
+      "phrase": "jointed limbs attached to a torso",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.38399994373321533,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a23",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 23,
+      "group_id": "attr:23",
+      "axis": "limb_arrangement",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "limb_arrangement::two_arms"
+      ],
+      "legacy_phrase": "two arms hanging at the sides of the torso",
+      "scoped_phrases": [
+        "two arms hanging at the sides of the torso"
+      ],
+      "phrase": "two arms hanging at the sides of the torso",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a24",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 24,
+      "group_id": "attr:24",
+      "axis": "limb_arrangement",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "limb_arrangement::two_legs"
+      ],
+      "legacy_phrase": "two upright legs beneath the body",
+      "scoped_phrases": [
+        "two legs extending straight down"
+      ],
+      "phrase": "two legs extending straight down",
+      "scope_mismatch": true,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a25",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 25,
+      "group_id": "attr:25",
+      "axis": "material_appearance",
+      "type": "Material",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "material_appearance::fabric"
+      ],
+      "legacy_phrase": "clothing of woven fabric covering the torso",
+      "scoped_phrases": [
+        "clothing of woven fabric covering the torso"
+      ],
+      "phrase": "clothing of woven fabric covering the torso",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a37",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 37,
+      "group_id": "attr:37",
+      "axis": "overall_silhouette",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "overall_silhouette::upright_stance"
+      ],
+      "legacy_phrase": "tall upright stance on two legs",
+      "scoped_phrases": [
+        "tall upright stance on two legs"
+      ],
+      "phrase": "tall upright stance on two legs",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8,
+          0.5
+        ],
+        [
+          1.0,
+          0.9,
+          0.6
+        ],
+        [
+          1.0,
+          0.9,
+          0.7
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a40",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 40,
+      "group_id": "attr:40",
+      "axis": "part_attachment",
+      "type": "BodyPart",
+      "role": null,
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "part_attachment::hand"
+      ],
+      "legacy_phrase": "hands with five fingers at the ends of the arms",
+      "scoped_phrases": [
+        "hands with five fingers at the ends of the arms"
+      ],
+      "phrase": "hands with five fingers at the ends of the arms",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a43",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 43,
+      "group_id": "attr:43",
+      "axis": "part_layout",
+      "type": "PartConfiguration",
+      "role": null,
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "part_layout::torso_above_hips"
+      ],
+      "legacy_phrase": "torso set above the hips with shoulders at the top",
+      "scoped_phrases": [
+        "torso set above the hips with shoulders at the top"
+      ],
+      "phrase": "torso set above the hips with shoulders at the top",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a46",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 46,
+      "group_id": "attr:46",
+      "axis": "snout_shape",
+      "type": "BodyPart",
+      "role": "head",
+      "profile": "local_part",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "snout_shape::nose"
+      ],
+      "legacy_phrase": "small protruding nose above the mouth",
+      "scoped_phrases": [
+        "small protruding nose above the mouth"
+      ],
+      "phrase": "small protruding nose above the mouth",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000238418579,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.5,
+          0.20000000298023224
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a50",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 50,
+      "group_id": "attr:50",
+      "axis": "symmetry",
+      "type": "PartConfiguration",
+      "role": "whole",
+      "profile": "spatial_relation",
+      "prior": 0.800000011920929,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "symmetry::bilateral_symmetry"
+      ],
+      "legacy_phrase": "left and right sides mirror each other",
+      "scoped_phrases": [
+        "left and right sides mirror each other"
+      ],
+      "phrase": "left and right sides mirror each other",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": true,
+      "ranking_prior": 0.21000000834465027,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.7,
+          0.3
+        ],
+        [
+          1.0,
+          0.65,
+          0.25
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a55",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 55,
+      "group_id": "attr:55",
+      "axis": "texture_pattern",
+      "type": "Texture",
+      "role": "surface",
+      "profile": "appearance",
+      "prior": 0.6000000238418579,
+      "source_status": "raw_class_fact",
+      "source_ids": [
+        "texture_pattern::hair"
+      ],
+      "legacy_phrase": "hair covering the top of the head",
+      "scoped_phrases": [
+        "hair covering the top of the head"
+      ],
+      "phrase": "hair covering the top of the head",
+      "scope_mismatch": false,
+      "structural": false,
+      "generic": false,
+      "ranking_prior": 0.11000002622604371,
+      "retention": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.05000000074505806
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a61",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 61,
+      "group_id": "atom:biped",
+      "axis": "curated:whole",
+      "type": "Contour",
+      "role": "whole",
+      "profile": "global_form",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "upright torso supported by two legs",
+      "scoped_phrases": [
+        "upright torso supported by two legs"
+      ],
+      "phrase": "upright torso supported by two legs",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.8,
+          0.5
+        ],
+        [
+          1,
+          0.9,
+          0.6
+        ],
+        [
+          1,
+          0.9,
+          0.7
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    },
+    {
+      "assertion_id": "VLCS:c4:a65",
+      "class_id": 4,
+      "class_name": "person",
+      "attribute_id": 65,
+      "group_id": "atom:hands",
+      "axis": "curated:arm",
+      "type": "BodyPart",
+      "role": "arm",
+      "profile": "local_part",
+      "prior": 0.8,
+      "source_status": "curated_provisional",
+      "source_ids": [],
+      "legacy_phrase": "two hands at ends of arms",
+      "scoped_phrases": [
+        "two hands at ends of arms"
+      ],
+      "phrase": "two hands at ends of arms",
+      "scope_mismatch": false,
+      "structural": true,
+      "generic": false,
+      "ranking_prior": 0.6000000000000001,
+      "retention": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.7,
+          0.3
+        ],
+        [
+          1,
+          0.65,
+          0.25
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "factual_review": "pending",
+      "visual_review": "pending"
+    }
+  ],
+  "negative_legacy_assertions": [],
+  "quarantined": [],
+  "pairs": [
+    {
+      "classes": [
+        3,
+        4
+      ],
+      "atoms": [
+        68,
+        61
+      ],
+      "kind": "typical_contrast",
+      "scope": "main object, resolved category senses",
+      "weight": 0.7,
+      "status": "soft, no implied negation"
+    },
+    {
+      "classes": [
+        0,
+        4
+      ],
+      "atoms": [
+        60,
+        65
+      ],
+      "kind": "typical_contrast",
+      "scope": "main object, resolved category senses",
+      "weight": 0.7,
+      "status": "soft, no implied negation"
+    },
+    {
+      "classes": [
+        1,
+        2
+      ],
+      "atoms": [
+        62,
+        69
+      ],
+      "kind": "typical_contrast",
+      "scope": "main object, resolved category senses",
+      "weight": 0.7,
+      "status": "soft, no implied negation"
+    }
+  ],
+  "composites": [
+    {
+      "class": 3,
+      "premises": [
+        66,
+        67
+      ],
+      "operator": "min",
+      "weight": 0.8,
+      "status": "soft co-support; not observed spatial conjunction"
+    },
+    {
+      "class": 4,
+      "premises": [
+        61,
+        65
+      ],
+      "operator": "min",
+      "weight": 0.8,
+      "status": "soft co-support; not observed spatial conjunction"
+    },
+    {
+      "class": 0,
+      "premises": [
+        60,
+        63
+      ],
+      "operator": "min",
+      "weight": 0.8,
+      "status": "soft co-support; not observed spatial conjunction"
+    },
+    {
+      "class": 1,
+      "premises": [
+        62,
+        64
+      ],
+      "operator": "min",
+      "weight": 0.8,
+      "status": "soft co-support; not observed spatial conjunction"
+    }
+  ],
+  "semantics": {
+    "group_id": "typed retrieval/grouping only; no equivalence or phrase inheritance",
+    "unknown": "not asserted; never negation",
+    "retention": "inherited provisional priors, not validated probabilities",
+    "relations": "legacy pairs/composites reference class_id + attribute_id; only applicable when all scoped positive premises exist",
+    "factual_review": "pending; provenance verification is not factual verification"
+  },
+  "source_sha256": {
+    "cad2": "56742d1264c34a27789fef3fa671f4b1a210eef0f17cf05b4afde826eb83b8d5",
+    "compiled_v4": "2babe845c07d65e26d8f0b528f454eac8b8e2e54f5f86ec451b8ed13ca670295",
+    "raw": "e5f463e3f3485083491a261aa1eb87418e76395974986e6f6b3db910d4924687"
+  },
+  "counts": {
+    "explicit_parent_fact": 4,
+    "raw_class_fact": 64,
+    "curated_provisional": 10,
+    "first_phrase_outside_scope": 4,
+    "positive_assertions": 78,
+    "multi_phrase_groups": 3
+  }
+}

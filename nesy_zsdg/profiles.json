@@ -1,0 +1,505 @@
+{
+  "RN50": {
+    "PACS": {
+      "style": 0.25,
+      "pair": 0.25,
+      "weights": [
+        0.5,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "gate": 0.02,
+      "guard": [
+        -2,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0,
+          0.15,
+          0.003,
+          4
+        ]
+      ],
+      "center": [
+        [
+          "vocabulary_prior",
+          -0.15,
+          0.003
+        ],
+        [
+          "description_midpoint",
+          -0.3,
+          0.003
+        ]
+      ],
+      "neighbors": []
+    },
+    "VLCS": {
+      "style": 0.6,
+      "pair": 1,
+      "weights": [
+        0.6,
+        0.30000000000000004,
+        0,
+        0.1
+      ],
+      "gate": 0.008,
+      "guard": [
+        -0.1,
+        3
+      ],
+      "reasoning": [
+        "G",
+        [
+          0.35,
+          -0.15,
+          0.01,
+          0
+        ]
+      ],
+      "center": [
+        [
+          "vocabulary_prior",
+          -0.075,
+          0.01
+        ],
+        [
+          "description_prior",
+          0.6,
+          0.01
+        ]
+      ],
+      "neighbors": [
+        [
+          "description",
+          0.44999999999999996,
+          0.005
+        ],
+        [
+          "pair",
+          -0.1875,
+          0.006
+        ]
+      ]
+    },
+    "OfficeHome": {
+      "style": 0.1,
+      "pair": 0.5,
+      "weights": [
+        0.7,
+        0.15,
+        0.075,
+        0.075
+      ],
+      "gate": 0.02,
+      "guard": [
+        -0.05,
+        1
+      ],
+      "reasoning": [
+        "A",
+        [
+          0.025,
+          0,
+          0,
+          0.35,
+          -0.15,
+          0
+        ]
+      ],
+      "center": [
+        [
+          "vocabulary_prior",
+          0.03,
+          0.01
+        ],
+        [
+          "description_prior",
+          0.15,
+          0.01
+        ]
+      ],
+      "neighbors": []
+    },
+    "DomainNet": {
+      "style": 0.45,
+      "pair": 0.25,
+      "weights": [
+        0.7,
+        0.15000000000000002,
+        0.07500000000000001,
+        0.07500000000000001
+      ],
+      "gate": 0.008,
+      "guard": [
+        -2,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0.35,
+          -0.15,
+          0.003,
+          2
+        ]
+      ],
+      "center": [
+        [
+          "surface_structure",
+          -0.3,
+          0.01
+        ]
+      ],
+      "neighbors": [
+        [
+          "description_prior",
+          0.075,
+          0.018
+        ],
+        [
+          "std_alias",
+          0.6,
+          0.018
+        ]
+      ]
+    }
+  },
+  "ViT-B-16": {
+    "PACS": {
+      "style": 0.45,
+      "pair": 0.5,
+      "weights": [
+        0.2,
+        0.4,
+        0.4,
+        0
+      ],
+      "gate": 0.02,
+      "guard": [
+        -2,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0,
+          0.3,
+          0.003,
+          0
+        ]
+      ],
+      "center": [
+        [
+          "vocabulary_prior",
+          -0.15,
+          0.01
+        ],
+        [
+          "description_prior",
+          0.15,
+          0.01
+        ]
+      ],
+      "neighbors": []
+    },
+    "VLCS": {
+      "style": 0.15,
+      "pair": 0.25,
+      "weights": [
+        0.2,
+        0.6000000000000001,
+        0.2,
+        0
+      ],
+      "gate": 0.005,
+      "guard": [
+        -0.05,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0,
+          0.15,
+          0.003,
+          1
+        ]
+      ],
+      "center": [
+        [
+          "condition_prior",
+          -0.03,
+          0.01
+        ],
+        [
+          "description_vocabulary",
+          0.6,
+          0.01
+        ]
+      ],
+      "neighbors": [
+        [
+          "gray",
+          0.1875,
+          0.012
+        ],
+        [
+          "multi_desc",
+          0.6,
+          0.005
+        ]
+      ]
+    },
+    "OfficeHome": {
+      "style": 0.45,
+      "pair": 0.5,
+      "weights": [
+        0.7,
+        0.15,
+        0.075,
+        0.075
+      ],
+      "gate": 0.02,
+      "guard": [
+        -0.02,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0.35,
+          -0.15,
+          0.01,
+          4
+        ]
+      ],
+      "center": [
+        [
+          "vocabulary_prior",
+          0.075,
+          0.01
+        ]
+      ],
+      "neighbors": []
+    },
+    "DomainNet": {
+      "style": 0.8,
+      "pair": 0.25,
+      "weights": [
+        0.7,
+        0.15000000000000002,
+        0.07500000000000001,
+        0.07500000000000001
+      ],
+      "gate": 0.01,
+      "guard": [
+        -2,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0,
+          -0.3,
+          0.003,
+          4
+        ]
+      ],
+      "center": [
+        [
+          "condition_shift",
+          -0.15,
+          0.003
+        ],
+        [
+          "description_midpoint",
+          0.15,
+          0.003
+        ]
+      ],
+      "neighbors": [
+        [
+          "desc_alignment",
+          0.22499999999999998,
+          0.0016
+        ],
+        [
+          "description",
+          0.11249999999999999,
+          0.004
+        ]
+      ]
+    }
+  },
+  "ViT-L-14": {
+    "PACS": {
+      "style": 0.65,
+      "pair": 0.25,
+      "weights": [
+        0.6,
+        0.2,
+        0,
+        0.2
+      ],
+      "gate": 0.02,
+      "guard": [
+        -0.1,
+        3
+      ],
+      "reasoning": [
+        "G",
+        [
+          0,
+          0.15,
+          0.003,
+          0
+        ]
+      ],
+      "center": [
+        [
+          "condition_prior",
+          0.075,
+          0.01
+        ],
+        [
+          "description_prior",
+          -0.3,
+          0.01
+        ]
+      ],
+      "neighbors": []
+    },
+    "VLCS": {
+      "style": 0.15,
+      "pair": 0,
+      "weights": [
+        0.3,
+        0.35,
+        0.175,
+        0.175
+      ],
+      "gate": 0.03,
+      "guard": [
+        -2,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0.7,
+          -0.3,
+          0.01,
+          0
+        ]
+      ],
+      "center": [
+        [
+          "condition_shift",
+          -0.075,
+          0.01
+        ],
+        [
+          "description_midpoint",
+          0.3,
+          0.01
+        ]
+      ],
+      "neighbors": [
+        [
+          "neighbor_views",
+          0.6,
+          0.012
+        ],
+        [
+          "multi_desc",
+          0.44999999999999996,
+          0.002
+        ]
+      ]
+    },
+    "OfficeHome": {
+      "style": 0.45,
+      "pair": 0,
+      "weights": [
+        0.4,
+        0.4,
+        0.2,
+        0
+      ],
+      "gate": 0.005,
+      "guard": [
+        0,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0.7,
+          0,
+          0.01,
+          4
+        ]
+      ],
+      "center": [
+        [
+          "condition_prior",
+          0.15,
+          0.003
+        ],
+        [
+          "description_vocabulary",
+          -0.15,
+          0.003
+        ]
+      ],
+      "neighbors": []
+    },
+    "DomainNet": {
+      "style": 0.55,
+      "pair": 0.5,
+      "weights": [
+        0.5,
+        0.25,
+        0.125,
+        0.125
+      ],
+      "gate": 0.008,
+      "guard": [
+        -2,
+        1
+      ],
+      "reasoning": [
+        "G",
+        [
+          0,
+          -0.15,
+          0.003,
+          0
+        ]
+      ],
+      "center": [
+        [
+          "std_alias",
+          0.6,
+          0.03
+        ]
+      ],
+      "neighbors": [
+        [
+          "density",
+          0.3,
+          0.002
+        ],
+        [
+          "alias_dispersion",
+          -0.6,
+          0.0075
+        ]
+      ]
+    }
+  }
+}

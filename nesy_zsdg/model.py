@@ -188,7 +188,6 @@ class Predictor:
     def predict(self, x, views, ids=None):
         """x is [N,D]. Supply all [N,3,D] views or just the eligible rows with ids."""
         cfg = self.cfg
-        k = self.k
         expected = self.eligible(x)
         if ids is None:
             ids = expected
@@ -198,14 +197,39 @@ class Predictor:
         if views.shape != (len(ids), 3, x.shape[1]):
             raise ValueError("Invalid view tensor")
         s = self.scores(torch.cat([x, views.flatten(0, 1)]), cfg["style"], cfg["pair"])
-        scores = s[: len(x)].clone()
+        return self.finish(x, views, ids, s[: len(x)].clone(), s[len(x) :])
+
+    @torch.inference_mode()
+    def predict_online(self, x, encode_extra):
+        """Request extra views only for rows that can use them."""
+        cfg = self.cfg
+        scores = self.scores(x, cfg["style"], cfg["pair"])
+        if self.dataset == "DomainNet":
+            top = scores.topk(2, 1).values
+            # Both fusion and subsequent reasoning must be inactive to skip a row.
+            ids = torch.where(top[:, 0] - top[:, 1] <= max(cfg["gate"], 0.03))[0]
+        else:
+            ids = self.eligible(x)
+        if not len(ids):
+            return (
+                scores.topk(2, 1).indices[:, 0]
+                if self.dataset == "DomainNet"
+                else scores.argmax(1)
+            )
+        views = encode_extra(ids)
+        extra = self.scores(views.flatten(0, 1), cfg["style"], cfg["pair"])
+        return self.finish(x, views, ids, scores, extra)
+
+    def finish(self, x, views, ids, scores, extra):
+        cfg = self.cfg
+        k = self.k
         if not len(ids):
             return scores.argmax(1)
         a = scores[ids].topk(2, 1)
         use = a.values[:, 0] - a.values[:, 1] <= cfg["gate"]
         mix = cfg["weights"]
         fused = scores[ids] * mix[0]
-        vs = s[len(x) :].reshape(len(ids), 3, -1)
+        vs = extra.reshape(len(ids), 3, -1)
         for i in range(3):
             fused.add_(vs[:, i], alpha=mix[i + 1])
         old = a.indices[:, 0]

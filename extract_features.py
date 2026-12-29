@@ -10,11 +10,11 @@ import torch
 from PIL import Image
 from torch.utils.data import DataLoader, Dataset
 
-from evaluate import SIZES
 from nesy_zsdg.encoder import encode_views, encoder
 from nesy_zsdg.model import PROFILES
 from prepare_ontology import ROOT, digest, verify, verify_bank
 
+SIZES = {"PACS": 9991, "VLCS": 10729, "OfficeHome": 15588, "DomainNet": 596006}
 DIM = {"RN50": 1024, "ViT-B-16": 512, "ViT-L-14": 768}
 LAYOUT = {
     "PACS": "pacs/images",
@@ -41,7 +41,7 @@ class Images(Dataset):
             raise RuntimeError(f"Cannot read {path}") from error
 
 
-def paths_for(args, ds):
+def paths_for(args, ds, *, check=True):
     manifest = verify(ROOT / "resources", Path(ds + ".tsv"))
     root = args.data_root / ds
     if not root.is_dir():
@@ -51,6 +51,8 @@ def paths_for(args, ds):
     ]
     if len(paths) != SIZES[ds]:
         raise ValueError(f"Unexpected manifest length for {ds}")
+    if not check:
+        return paths
     for path in paths:
         if not path.is_file():
             raise FileNotFoundError(

@@ -15,12 +15,16 @@ def encoder(path, name, device):
     missing, extra = net.load_state_dict(state, strict=False)
     if missing or set(extra) - {"input_resolution", "context_length", "vocab_size"}:
         raise ValueError(f"Incompatible checkpoint {missing}, {extra}")
+    print(f"Loaded CLIP weights: {path}", flush=True)
     return net.eval().requires_grad_(False).to(device), pre
 
 
 def encode_views(net, pixels, name, dataset):
-    views = interventions(pixels)
-    amp = pixels.device.type.startswith("cuda") and (
+    return encode_batch(net, interventions(pixels), name, dataset)
+
+
+def encode_batch(net, views, name, dataset):
+    amp = views[0].device.type.startswith("cuda") and (
         name != "ViT-B-16" or dataset == "DomainNet"
     )
     with torch.autocast("cuda", dtype=torch.float16, enabled=amp):

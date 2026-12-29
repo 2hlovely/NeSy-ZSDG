@@ -2,7 +2,7 @@
 
 ![NeSy-ZSDG](./images/doraemon.png)
 
-English | [Simplified Chinese](./README_CN.md)
+English | [Simplified Chinese](./README_cn.md)
 
 Zero-shot domain generalization (ZSDG) aims to recognize unseen categories in unseen target domains. We propose NeSy-ZSDG, which combines frozen CLIP encoders with ontology rules to classify images without model training or learnable prompts.
 
